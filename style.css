@@ -1,0 +1,150 @@
+ @font-face {
+    font-family:hero ;
+    src: url(./NType82-Regular.otf);
+ }
+ *{margin:0%;
+  padding: 0%; 
+box-sizing: border-box;} 
+  
+
+body,html{
+        
+    height: 2000px;
+    width: 100%;
+    background-color: black;
+
+
+} 
+div{
+     width: 100%; 
+     height: 100%; 
+     background-color: white;
+} 
+
+#box1{
+       width: 100%; 
+       height: 100px; 
+       background-color: blueviolet; 
+       text-align: center; 
+       padding: 10px;
+
+} 
+h1{
+    color: antiquewhite; 
+    font-family: hero;
+} 
+  
+h5{
+    padding: 5px;
+}
+
+
+#h1{
+     color: black; 
+     text-align: center;
+     font-weight: 900; 
+     text-transform: capitalize;
+     font-size: 50px;
+     padding-top: 10px;
+}
+    h4{ font: 400;
+        text-align: center;
+
+
+    }  
+
+#box2{
+          height: 200px; 
+          width: 70%; 
+          background-color: darkgray; 
+           margin-left: 210px;
+
+}    #h2{
+    text-align: center;
+    text-transform: uppercase; 
+    padding-top: 20px;
+}
+ #box3{  height:30px;
+          
+         background-color: white;
+         text-align: center; 
+         border:1px solid darkgray ; 
+         padding-top: 10px;
+        text-transform:uppercase; }
+        
+   #box4{  height:30px;
+         background-color: white;
+         text-align: center; 
+         border:1px solid darkgray ; 
+         padding-top: 5px; 
+         margin-top: 40px;
+         text-transform:uppercase ;
+}
+#box5{   height: 300px; 
+          width: 90%;
+          background-color: darkgoldenrod; 
+          margin-top: 100px; margin-left: 60px;
+          text-align: center; 
+          font-family: Arial, Helvetica, sans-serif;
+          font-weight: 800; 
+          padding-top: 20px;
+
+
+
+ } 
+.box{   height: 50px;
+        width:  100%;
+        background-color:white; 
+        padding: 10px; 
+        border: 5px solid darkgoldenrod;
+ } 
+   
+
+
+ #box6{
+          height: 300px; 
+          width: 90%;
+          background-color: skyblue; 
+          margin-top: 100px; margin-left: 60px;
+          text-align: center; 
+          padding-top:10px;
+          font-weight: 900;
+          font-size: large;
+
+ }
+ .box1{   height: 50px;
+        width:  100%;
+        background-color:white; 
+        padding: 10px; 
+        border: 5px solid rosybrown; 
+        text-transform: uppercase;  
+        margin-top: 10px;
+        
+ } 
+ #box7{
+         height:300px;
+         width: 90%;
+         background-color:lightgreen; 
+         margin-left: 60px; 
+         text-align: center;
+         padding: 10px;  
+         font-weight: 900;
+         margin-top: 2px;
+ }
+
+
+.box3{
+        height: 50px;
+        width: 100%;
+        background-color: blue; 
+        border: 5px solid black; 
+        padding: 10px; margin-top: 10px;
+
+
+
+} 
+#my{ text-align: center; 
+color: brown;  
+margin-top: 70px;
+
+}
